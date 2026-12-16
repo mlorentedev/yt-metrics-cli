@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.9](https://github.com/mlorentedev/yt-metrics-cli/compare/v0.2.8...v0.2.9) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** Update dependency oauthlib to v4.0.1 [SECURITY] ([#126](https://github.com/mlorentedev/yt-metrics-cli/issues/126)) ([5435965](https://github.com/mlorentedev/yt-metrics-cli/commit/5435965f80b5d405563502f539bb12945c34044e))
+
+
+### Documentation
+
+* **agents:** describe the lessons check that replaced the script ([#122](https://github.com/mlorentedev/yt-metrics-cli/issues/122)) ([72ffc17](https://github.com/mlorentedev/yt-metrics-cli/commit/72ffc17a4efbff11acef4e159d7be531ce64292f))
+
 ## [0.2.8](https://github.com/mlorentedev/yt-metrics-cli/compare/v0.2.7...v0.2.8) (2026-10-19)
 
 
