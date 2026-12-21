@@ -23,7 +23,7 @@ jobs:
           # alters lockfile output would turn 'uv lock --check' red on a perfectly synced
           # lock while the step's message blames a version bump -- the same wrong-cause
           # failure this repo recorded in lesson-011. PR-Agent raised it on #102.
-          version: "0.13.15"
+          version: "0.14.0"
 
       - name: Set up Python ${{ matrix.python-version }}
         run: uv python install ${{ matrix.python-version }}
